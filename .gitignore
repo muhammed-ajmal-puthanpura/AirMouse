@@ -1,0 +1,25 @@
+# Virtual Environment
+airmouse_env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Config (optional - remove if you want to push default config)
+airmouse_config.json
+
+# MediaPipe model file (large file)
+*.task
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs
+*.log
